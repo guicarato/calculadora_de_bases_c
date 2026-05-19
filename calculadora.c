@@ -53,7 +53,7 @@ long long int decimaltot (int base, char n[32]){
     return tot;
 }
 
-int main (void){
+int main (){
     int base, base2, rest[64];
     char nome[20], n[32], re, nome1[20];
     
